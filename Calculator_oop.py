@@ -19,6 +19,14 @@ class Calculator:
 
 # ---- Main Program ----
 calc = Calculator()
+print("\n--- MENU ---")
+print("1. Addition")
+print("2. Subtraction")
+print("3. Multiplication")
+print("4. Division")
+
+choice = int(input("Enter your choice (1-4): "))
+
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 
@@ -26,3 +34,4 @@ print("Addition:", calc.add(a, b))
 print("Subtraction:", calc.subtract(a, b))
 print("Multiplication:", calc.multiply(a, b))
 print("Division:", calc.divide(a, b))
+
